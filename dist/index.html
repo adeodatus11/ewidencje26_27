@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c3a">
+  <meta name="description" content="Planer konsultacji i zebrań z rodzicami Szkoły Mistrzów. Przydział sal i dokumenty do druku.">
+  <title>Konsultacje i zebrania · Szkoła Mistrzów</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Planer Szkoły Mistrzów — strona główna"><span class="brand-mark" aria-hidden="true">M</span><span>Szkoła Mistrzów<small>ORGANIZACJA SPOTKAŃ</small></span></a>
+    <div class="top-actions"><span id="save-status" role="status">Ładowanie ewidencji…</span><button class="button quiet" id="backup">Zapisz kopię</button><button class="button quiet" id="restore">Wczytaj kopię</button><input id="backup-file" type="file" accept="application/json,.json" hidden></div>
+  </header>
+  <main>
+    <div class="page-title"><div><p class="eyebrow">PLANER SPOTKAŃ · 2026/27</p><h1>Konsultacje i zebrania</h1><p>Obecni nauczyciele, właściwe sale, gotowe pismo.</p></div><div class="title-actions"><button class="button" id="download-document">Pobierz pismo</button><button class="button primary" id="print">Drukuj / zapisz PDF</button></div></div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+    <div class="workspace">
+      <section class="editor" aria-label="Ustawienia spotkania">
+        <nav class="tabs" aria-label="Etapy przygotowania"><button data-tab="event" class="selected" aria-selected="true">Spotkanie</button><button data-tab="teachers" aria-selected="false">Nauczyciele</button><button data-tab="rooms" aria-selected="false">Sale</button><button data-tab="meetings" aria-selected="false">Zebrania <span id="meeting-count">0</span></button></nav>
+        <div id="editor-panel"></div>
+      </section>
+      <section class="preview" aria-label="Podgląd pisma">
+        <div class="preview-bar"><div><span class="preview-icon" aria-hidden="true">▤</span><strong>Podgląd pisma</strong></div><span>Format A4 · aktualizuje się na bieżąco</span></div>
+        <div id="alerts" aria-live="polite"></div>
+        <div class="paper-wrap"><article class="paper" id="document"><p>Wczytywanie danych…</p></article></div>
+      </section>
+    </div>
+    <footer><span>Dane z planu: 7.09–11.12.2026 · <a href="https://plan.szkolamistrzow.info/" target="_blank" rel="noopener">Źródło ewidencji</a></span><span>Zmiany zapisują się w tej przeglądarce. Kopia JSON pozwala przenieść plan.</span></footer>
+  </main>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Włącz JavaScript, aby korzystać z planera.</noscript>
+</body>
+</html>

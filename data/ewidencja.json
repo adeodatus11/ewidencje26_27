@@ -1,0 +1,2916 @@
+{
+  "teachers": [
+    {
+      "code": "AH",
+      "full_name": "Agnieszka Hudziec",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2CA"
+      ],
+      "subjects": [
+        "Chemia",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FA",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "2CA",
+        "2CB",
+        "2K",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "4TFA",
+        "4TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "26",
+        "30"
+      ],
+      "room_usage": {
+        "26": 25,
+        "30": 1
+      }
+    },
+    {
+      "code": "AJ",
+      "full_name": "Joanna Antoszewska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3WA"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FA",
+        "1FB",
+        "2CB",
+        "2K",
+        "3CA",
+        "3TFB",
+        "3WA",
+        "5TFB"
+      ],
+      "rooms": [
+        "23"
+      ],
+      "room_usage": {
+        "23": 1
+      }
+    },
+    {
+      "code": "AK",
+      "full_name": "Aleksandra Karczmarz",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2TFA"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFH",
+        "2CA",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2K",
+        "2S",
+        "2TFA",
+        "2TH",
+        "3FC",
+        "5TFB"
+      ],
+      "rooms": [
+        "4",
+        "27",
+        "32"
+      ],
+      "room_usage": {
+        "4": 6,
+        "27": 6,
+        "32": 9
+      }
+    },
+    {
+      "code": "AM",
+      "full_name": "Anna Misiąg",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "5TFB"
+      ],
+      "subjects": [
+        "Język niemiecki",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "2TFA",
+        "2TH",
+        "2WA",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB",
+        "4TH",
+        "5TFB"
+      ],
+      "rooms": [
+        "44"
+      ],
+      "room_usage": {
+        "44": 26
+      }
+    },
+    {
+      "code": "AO",
+      "full_name": "Anna Kosin",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "4TH"
+      ],
+      "subjects": [
+        "Marketing w działalności handlowej",
+        "Organizacja i technika sprzedaży",
+        "Organizacja sprzedaży",
+        "Pracownia sprzedaży",
+        "Towar jako przedmiot handlu",
+        "Towaroznawstwo",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1S",
+        "1TFH",
+        "1TH",
+        "2S",
+        "2TH",
+        "3K",
+        "3TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "41",
+        "42"
+      ],
+      "room_usage": {
+        "41": 6,
+        "42": 23
+      }
+    },
+    {
+      "code": "AS",
+      "full_name": "Alicja Smereka",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1TFH"
+      ],
+      "subjects": [
+        "Geografia",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFB",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "31"
+      ],
+      "room_usage": {
+        "31": 26
+      }
+    },
+    {
+      "code": "BC",
+      "full_name": "Bożena Czukiewska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2TH"
+      ],
+      "subjects": [
+        "Pracownia sprzedaży",
+        "Symulacyjna firma handlowa",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFH",
+        "2TH",
+        "4TH"
+      ],
+      "rooms": [
+        "37",
+        "41"
+      ],
+      "room_usage": {
+        "37": 5,
+        "41": 12
+      }
+    },
+    {
+      "code": "BI",
+      "full_name": "Iwona Bujanowska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1S"
+      ],
+      "subjects": [
+        "Matematyka",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1S",
+        "1TFB",
+        "2K",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3FA",
+        "3FB",
+        "3TFB",
+        "3WA",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "29"
+      ],
+      "room_usage": {
+        "29": 26
+      }
+    },
+    {
+      "code": "BK",
+      "full_name": "Beata Krzemińska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3FB"
+      ],
+      "subjects": [
+        "Projektowanie fryzur",
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - barber"
+      ],
+      "classes": [
+        "1FB",
+        "1TFH",
+        "3FB",
+        "4TFA",
+        "5TFB"
+      ],
+      "rooms": [
+        "5",
+        "6"
+      ],
+      "room_usage": {
+        "5": 29,
+        "6": 7
+      }
+    },
+    {
+      "code": "Bp",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Język polski"
+      ],
+      "classes": [
+        "1K",
+        "1TFB",
+        "2FA",
+        "2TH",
+        "3FB",
+        "3TFA",
+        "4TFA"
+      ],
+      "rooms": [
+        "18"
+      ],
+      "room_usage": {
+        "18": 18
+      }
+    },
+    {
+      "code": "DK",
+      "full_name": "Krystyna Dalach",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2FA"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FC",
+        "1TFA",
+        "2FA",
+        "2TFB",
+        "3FA",
+        "4TFA",
+        "4TFB",
+        "5TH"
+      ],
+      "rooms": [
+        "22"
+      ],
+      "room_usage": {
+        "22": 1
+      }
+    },
+    {
+      "code": "Dn",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Język angielski"
+      ],
+      "classes": [
+        "1B",
+        "1FA",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "32",
+        "43",
+        "44"
+      ],
+      "room_usage": {
+        "32": 1,
+        "43": 5,
+        "44": 3
+      }
+    },
+    {
+      "code": "DP",
+      "full_name": "Paweł Danielewski",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "4TFA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Projektowanie fryzur",
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFH",
+        "2TFB",
+        "3TFA",
+        "3TFB",
+        "4TFA"
+      ],
+      "rooms": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "room_usage": {
+        "3": 6,
+        "4": 8,
+        "5": 4,
+        "6": 14
+      }
+    },
+    {
+      "code": "DS",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Marketing w działalności handlowej",
+        "Obsługa klientów",
+        "rozwój kompetencji zawodowych - kompetencje zawodowe"
+      ],
+      "classes": [
+        "1S",
+        "1TFH",
+        "1TH",
+        "2S",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "3",
+        "40",
+        "41",
+        "42"
+      ],
+      "room_usage": {
+        "3": 3,
+        "40": 7,
+        "41": 5,
+        "42": 2
+      }
+    },
+    {
+      "code": "EK",
+      "full_name": "Ewelina Krycia",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1TFA"
+      ],
+      "subjects": [
+        "Język polski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1S",
+        "1TFA",
+        "2TFB",
+        "3WA",
+        "4TFB",
+        "5TFB"
+      ],
+      "rooms": [
+        "33"
+      ],
+      "room_usage": {
+        "33": 24
+      }
+    },
+    {
+      "code": "EM",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "2TFB",
+        "3TFB"
+      ],
+      "rooms": [
+        "6",
+        "prF2"
+      ],
+      "room_usage": {
+        "6": 7,
+        "prF2": 20
+      }
+    },
+    {
+      "code": "EO",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Matematyka"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FB",
+        "1K",
+        "1WA",
+        "1WB",
+        "2CB",
+        "2FA",
+        "2FB",
+        "3FC"
+      ],
+      "rooms": [
+        "17",
+        "26",
+        "29"
+      ],
+      "room_usage": {
+        "17": 7,
+        "26": 1,
+        "29": 11
+      }
+    },
+    {
+      "code": "FA",
+      "full_name": "Anna Filipek",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1WB"
+      ],
+      "subjects": [
+        "Język polski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TH",
+        "1WA",
+        "1WB",
+        "2CA",
+        "2CB",
+        "2FC",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FC",
+        "3K"
+      ],
+      "rooms": [
+        "30"
+      ],
+      "room_usage": {
+        "30": 24
+      }
+    },
+    {
+      "code": "FL",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Matematyka",
+        "rozwój kompetencji zawodowych - matematyka w działalności gospodarczej"
+      ],
+      "classes": [
+        "4TFA",
+        "4TFB"
+      ],
+      "rooms": [
+        "17"
+      ],
+      "room_usage": {
+        "17": 8
+      }
+    },
+    {
+      "code": "Gt",
+      "full_name": "Anna Galert",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1FB"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "3TFB",
+        "4TFA"
+      ],
+      "rooms": [
+        "05",
+        "33"
+      ],
+      "room_usage": {
+        "05": 22,
+        "33": 2
+      }
+    },
+    {
+      "code": "IL",
+      "full_name": "Iwona Leńczowska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2FC"
+      ],
+      "subjects": [
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - fryzjerstwo naturalne"
+      ],
+      "classes": [
+        "1FA",
+        "1FC",
+        "2FA",
+        "2FC",
+        "2TFA",
+        "3FA",
+        "3TFA"
+      ],
+      "rooms": [
+        "2",
+        "09",
+        "prF2",
+        "prF3"
+      ],
+      "room_usage": {
+        "2": 4,
+        "09": 7,
+        "prF2": 13,
+        "prF3": 3
+      }
+    },
+    {
+      "code": "JA",
+      "full_name": "Agnieszka Jastrzębska- Majtyka",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "4TFB"
+      ],
+      "subjects": [
+        "Projektowanie fryzur",
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - fryzjerstwo wellness"
+      ],
+      "classes": [
+        "1FA",
+        "2FB",
+        "2TFA",
+        "4TFB"
+      ],
+      "rooms": [
+        "3",
+        "6"
+      ],
+      "room_usage": {
+        "3": 22,
+        "6": 7
+      }
+    },
+    {
+      "code": "KE",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Język polski"
+      ],
+      "classes": [
+        "1B",
+        "3B"
+      ],
+      "rooms": [
+        "33"
+      ],
+      "room_usage": {
+        "33": 7
+      }
+    },
+    {
+      "code": "Kj",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Edukacja obywatelska"
+      ],
+      "classes": [
+        "2CA",
+        "2CB",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2K",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "3WA"
+      ],
+      "rooms": [
+        "4",
+        "19",
+        "30"
+      ],
+      "room_usage": {
+        "4": 16,
+        "19": 1,
+        "30": 3
+      }
+    },
+    {
+      "code": "KK",
+      "full_name": "Katarzyna Świerzewicz",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1K"
+      ],
+      "subjects": [
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - zasady zdrowego żywienia",
+        "technika w produkcji gastronomicznej",
+        "technologia gastronomiczna z towaroznawstwem"
+      ],
+      "classes": [
+        "1K",
+        "2K"
+      ],
+      "rooms": [
+        "22",
+        "29",
+        "34",
+        "40"
+      ],
+      "room_usage": {
+        "22": 1,
+        "29": 6,
+        "34": 4,
+        "40": 1
+      }
+    },
+    {
+      "code": "KP",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Edukacja dla bezpieczeństwa",
+        "Wychowanie fizyczne"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFH",
+        "1WA",
+        "1WB",
+        "2CA",
+        "2FB",
+        "2S"
+      ],
+      "rooms": [
+        "3",
+        "40"
+      ],
+      "room_usage": {
+        "3": 2,
+        "40": 7
+      }
+    },
+    {
+      "code": "KR",
+      "full_name": "Marcin Kruk",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2FB"
+      ],
+      "subjects": [
+        "Bezpieczeństwo i Higiena Pracy",
+        "Chemia",
+        "Projektowanie fryzur",
+        "Techniki fryzjerskie",
+        "Wykonywanie fryzur na podstawie projektów (zajęcia praktyczne)",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - życie jako rozwój osobisty"
+      ],
+      "classes": [
+        "1B",
+        "1FC",
+        "2FB",
+        "3B"
+      ],
+      "rooms": [
+        "4"
+      ],
+      "room_usage": {
+        "4": 27
+      }
+    },
+    {
+      "code": "KS",
+      "full_name": "Krystyna Stępień",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1CA"
+      ],
+      "subjects": [
+        "Technika w produkcji cukierniczej",
+        "Technologie produkcji cukierniczej",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - dekoracje w cukiernictwie"
+      ],
+      "classes": [
+        "1CA",
+        "2CA",
+        "3CA"
+      ],
+      "rooms": [
+        "prS"
+      ],
+      "room_usage": {
+        "prS": 18
+      }
+    },
+    {
+      "code": "KW",
+      "full_name": "Kamil Wójcik",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2WA"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TH",
+        "1WB",
+        "2K",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3K",
+        "3TFB",
+        "4TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "30"
+      ],
+      "room_usage": {
+        "30": 1
+      }
+    },
+    {
+      "code": "KY",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Matematyka"
+      ],
+      "classes": [
+        "1B",
+        "3B"
+      ],
+      "rooms": [
+        "17"
+      ],
+      "room_usage": {
+        "17": 6
+      }
+    },
+    {
+      "code": "LN",
+      "full_name": "Lidia Nestoruk",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1FC"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FC",
+        "1K",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "3TFA",
+        "3WA",
+        "5TFB",
+        "5TH"
+      ],
+      "rooms": [
+        "17"
+      ],
+      "room_usage": {
+        "17": 1
+      }
+    },
+    {
+      "code": "MB",
+      "full_name": "Małgorzata Biezmienow",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3CA"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FB",
+        "1K",
+        "1TFA",
+        "1TFH",
+        "1TH",
+        "2TFB",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3K",
+        "4TFB"
+      ],
+      "rooms": [
+        "27",
+        "32",
+        "43"
+      ],
+      "room_usage": {
+        "27": 3,
+        "32": 10,
+        "43": 10
+      }
+    },
+    {
+      "code": "MC",
+      "full_name": "Marcin Cieśla",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2S"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1S",
+        "1TFB",
+        "1TFH",
+        "1WA",
+        "1WB",
+        "2S",
+        "2WA",
+        "3CA"
+      ],
+      "rooms": [
+        "17"
+      ],
+      "room_usage": {
+        "17": 1
+      }
+    },
+    {
+      "code": "MF",
+      "full_name": "Małgorzata Fiodorów",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2TFB"
+      ],
+      "subjects": [
+        "Język niemiecki",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFB",
+        "2WA",
+        "3TFB",
+        "3WA",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "17",
+        "23",
+        "33"
+      ],
+      "room_usage": {
+        "17": 20,
+        "23": 2,
+        "33": 2
+      }
+    },
+    {
+      "code": "MG",
+      "full_name": "Mariola Granatowska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2CB"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1B",
+        "1TFB",
+        "1TH",
+        "2CB",
+        "2K",
+        "3B",
+        "3TFA",
+        "3TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "05",
+        "32",
+        "43",
+        "44"
+      ],
+      "room_usage": {
+        "05": 5,
+        "32": 9,
+        "43": 5,
+        "44": 2
+      }
+    },
+    {
+      "code": "MK",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Technika w produkcji cukierniczej",
+        "Technologie produkcji cukierniczej",
+        "rozwój kompetencji zawodowych - dekoracje w cukiernictwie"
+      ],
+      "classes": [
+        "1CB",
+        "3CB"
+      ],
+      "rooms": [
+        "32",
+        "34",
+        "prS"
+      ],
+      "room_usage": {
+        "32": 4,
+        "34": 2,
+        "prS": 1
+      }
+    },
+    {
+      "code": "ML",
+      "full_name": "Barbara Małecka",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3K"
+      ],
+      "subjects": [
+        "Biologia",
+        "Edukacja zdrowotna",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "2CA",
+        "2FB",
+        "2TFA",
+        "3FB",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA"
+      ],
+      "rooms": [
+        "27",
+        "28"
+      ],
+      "room_usage": {
+        "27": 9,
+        "28": 17
+      }
+    },
+    {
+      "code": "MN",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Informatyka"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "2TFA",
+        "3TFB"
+      ],
+      "rooms": [
+        "37",
+        "38"
+      ],
+      "room_usage": {
+        "37": 4,
+        "38": 4
+      }
+    },
+    {
+      "code": "MP",
+      "full_name": "Małgorzata Pietrycha",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3FC"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1TH",
+        "2FB",
+        "2FC",
+        "2TH",
+        "3FB",
+        "3FC",
+        "4TH"
+      ],
+      "rooms": [
+        "3"
+      ],
+      "room_usage": {
+        "3": 1
+      }
+    },
+    {
+      "code": "Mr",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "rozwój kompetencji zawodowych - zasady zdrowego żywienia",
+        "technika w produkcji gastronomicznej",
+        "technologia gastronomiczna z towaroznawstwem"
+      ],
+      "classes": [
+        "2K",
+        "3K"
+      ],
+      "rooms": [
+        "30",
+        "34",
+        "40"
+      ],
+      "room_usage": {
+        "30": 1,
+        "34": 2,
+        "40": 2
+      }
+    },
+    {
+      "code": "MU",
+      "full_name": "Anna Mucha",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1CB"
+      ],
+      "subjects": [
+        "Biologia",
+        "Chemia",
+        "Edukacja zdrowotna",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1TFB",
+        "1TFH",
+        "2FA",
+        "2FC",
+        "2S",
+        "2TH",
+        "2WA",
+        "3CA",
+        "3FA",
+        "3FB",
+        "4TH"
+      ],
+      "rooms": [
+        "26",
+        "28",
+        "31",
+        "34",
+        "42"
+      ],
+      "room_usage": {
+        "26": 4,
+        "28": 16,
+        "31": 3,
+        "34": 1,
+        "42": 3
+      }
+    },
+    {
+      "code": "MY",
+      "full_name": "Magdalena Taszycka",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3TFA"
+      ],
+      "subjects": [
+        "Informatyka",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFB",
+        "2TH",
+        "3TFA",
+        "3TFB"
+      ],
+      "rooms": [
+        "38"
+      ],
+      "room_usage": {
+        "38": 26
+      }
+    },
+    {
+      "code": "MZ",
+      "full_name": "Magdalena Zaleska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3FA"
+      ],
+      "subjects": [
+        "Historia",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FA",
+        "1TFA",
+        "1TFH",
+        "2CA",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2TFB",
+        "2TH",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "4TFB",
+        "4TH",
+        "5TFB",
+        "5TH"
+      ],
+      "rooms": [
+        "19"
+      ],
+      "room_usage": {
+        "19": 23
+      }
+    },
+    {
+      "code": "Nm",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Matematyka"
+      ],
+      "classes": [
+        "1FA",
+        "1FC",
+        "1TFA",
+        "1TFH",
+        "1TH",
+        "2CA",
+        "2FC",
+        "2S",
+        "2TFA",
+        "3CA",
+        "3CB",
+        "3K",
+        "3TFA",
+        "5TFB"
+      ],
+      "rooms": [
+        "34"
+      ],
+      "room_usage": {
+        "34": 27
+      }
+    },
+    {
+      "code": "PM",
+      "full_name": "Paweł Młynarczyk",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1WA"
+      ],
+      "subjects": [
+        "Edukacja dla bezpieczeństwa",
+        "Informatyka",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFB",
+        "1TH",
+        "1WA",
+        "1WB",
+        "3B"
+      ],
+      "rooms": [
+        "37",
+        "38",
+        "40"
+      ],
+      "room_usage": {
+        "37": 4,
+        "38": 4,
+        "40": 5
+      }
+    },
+    {
+      "code": "PS",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Religia"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "2CA",
+        "2CB",
+        "2FA",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3FB",
+        "3TFB",
+        "4TFA",
+        "4TFB",
+        "5TFB"
+      ],
+      "rooms": [
+        "3",
+        "5",
+        "18"
+      ],
+      "room_usage": {
+        "3": 1,
+        "5": 1,
+        "18": 1
+      }
+    },
+    {
+      "code": "Re",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Technika w produkcji cukierniczej",
+        "Technologie produkcji cukierniczej",
+        "rozwój kompetencji zawodowych - dekoracje w cukiernictwie",
+        "technika w produkcji gastronomicznej"
+      ],
+      "classes": [
+        "1CB",
+        "2CB",
+        "2K"
+      ],
+      "rooms": [
+        "40",
+        "prS"
+      ],
+      "room_usage": {
+        "40": 6,
+        "prS": 5
+      }
+    },
+    {
+      "code": "RJ",
+      "full_name": "Julita Rejno",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3CB"
+      ],
+      "subjects": [
+        "Wychowanie fizyczne",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1FA",
+        "1S",
+        "2CA",
+        "2TFA",
+        "2WA",
+        "3CB",
+        "3K",
+        "3WA"
+      ],
+      "rooms": [
+        "29"
+      ],
+      "room_usage": {
+        "29": 1
+      }
+    },
+    {
+      "code": "Sa",
+      "full_name": "Agnieszka Skarupa",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "5TH"
+      ],
+      "subjects": [
+        "Obsługa klienta",
+        "Obsługa klientów",
+        "Organizacja sprzedaży",
+        "Pracownia sprzedaży",
+        "Przedsiębiorca w handlu",
+        "Symulacyjna firma handlowa",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1TFH",
+        "1TH",
+        "2TH",
+        "3K",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "37",
+        "40",
+        "41"
+      ],
+      "room_usage": {
+        "37": 16,
+        "40": 5,
+        "41": 16
+      }
+    },
+    {
+      "code": "SD",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Wychowanie fizyczne"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "3FB"
+      ],
+      "rooms": [],
+      "room_usage": {}
+    },
+    {
+      "code": "SE",
+      "full_name": "Eleonora Smirnow-Zechman",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Biznes i Zarządzanie"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFA",
+        "2TFB",
+        "2TH"
+      ],
+      "rooms": [
+        "23"
+      ],
+      "room_usage": {
+        "23": 25
+      }
+    },
+    {
+      "code": "SM",
+      "full_name": "Sylwia Mikołajczak",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1FA"
+      ],
+      "subjects": [
+        "Podstawy fryzjerstwa",
+        "Techniki fryzjerskie",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2TFA",
+        "2TFB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3TFA",
+        "3TFB"
+      ],
+      "rooms": [
+        "2"
+      ],
+      "room_usage": {
+        "2": 25
+      }
+    },
+    {
+      "code": "So",
+      "full_name": "Anna Sobczak",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1TFB"
+      ],
+      "subjects": [
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FB",
+        "1TFB",
+        "2FA",
+        "2TFA",
+        "2TFB"
+      ],
+      "rooms": [
+        "2",
+        "5",
+        "18",
+        "prF2",
+        "prF3"
+      ],
+      "room_usage": {
+        "2": 3,
+        "5": 6,
+        "18": 3,
+        "prF2": 7,
+        "prF3": 10
+      }
+    },
+    {
+      "code": "Sp",
+      "full_name": "Karolina Sałdyka-Rusek",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "2K"
+      ],
+      "subjects": [
+        "Biologia",
+        "Edukacja zdrowotna",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TH",
+        "2CB",
+        "2K",
+        "2S",
+        "2TFB",
+        "3CB",
+        "3FA",
+        "3FC",
+        "4TFB",
+        "5TFB"
+      ],
+      "rooms": [
+        "26",
+        "27",
+        "31"
+      ],
+      "room_usage": {
+        "26": 4,
+        "27": 7,
+        "31": 15
+      }
+    },
+    {
+      "code": "UM",
+      "full_name": "Magdalena Ulanowska",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "3TFB"
+      ],
+      "subjects": [
+        "Język polski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FC",
+        "1TFH",
+        "2FB",
+        "2K",
+        "2S",
+        "2TFA",
+        "2WA",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ],
+      "rooms": [
+        "22"
+      ],
+      "room_usage": {
+        "22": 25
+      }
+    },
+    {
+      "code": "WB",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Fizyka"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "2",
+        "17",
+        "22",
+        "23"
+      ],
+      "room_usage": {
+        "2": 4,
+        "17": 1,
+        "22": 6,
+        "23": 5
+      }
+    },
+    {
+      "code": "WK",
+      "full_name": "Waldemar Kaczorowski",
+      "name_status": "potwierdzone_w_planie",
+      "homeroom_classes": [
+        "1TH"
+      ],
+      "subjects": [
+        "Historia",
+        "Rozwój zainteresowań i kreatywności - obsługa klienta",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFB",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2CB",
+        "2K",
+        "2S",
+        "2TFA",
+        "2WA",
+        "3CA",
+        "3CB",
+        "3WA",
+        "4TFA"
+      ],
+      "rooms": [
+        "18",
+        "19",
+        "22"
+      ],
+      "room_usage": {
+        "18": 15,
+        "19": 7,
+        "22": 1
+      }
+    },
+    {
+      "code": "ŁW",
+      "full_name": null,
+      "name_status": "brak_pełnego_nazwiska_w_planie",
+      "homeroom_classes": [],
+      "subjects": [
+        "Język angielski",
+        "Język angielski zawodowy"
+      ],
+      "classes": [
+        "1B",
+        "1CA",
+        "1FC",
+        "1S",
+        "2S",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFB",
+        "4TFA",
+        "4TFB",
+        "4TH"
+      ],
+      "rooms": [
+        "2",
+        "27",
+        "29",
+        "30",
+        "32",
+        "33",
+        "40",
+        "42",
+        "43"
+      ],
+      "room_usage": {
+        "2": 1,
+        "27": 5,
+        "29": 4,
+        "30": 4,
+        "32": 3,
+        "33": 1,
+        "40": 1,
+        "42": 3,
+        "43": 2
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "code": "2",
+      "teachers": [
+        "IL",
+        "SM",
+        "So",
+        "WB",
+        "ŁW"
+      ],
+      "subjects": [
+        "Fizyka",
+        "Język angielski zawodowy",
+        "Podstawy fryzjerstwa",
+        "Techniki fryzjerskie",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2TFA",
+        "2TFB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB"
+      ]
+    },
+    {
+      "code": "3",
+      "teachers": [
+        "DP",
+        "DS",
+        "JA",
+        "KP",
+        "MP",
+        "PS"
+      ],
+      "subjects": [
+        "Edukacja dla bezpieczeństwa",
+        "Projektowanie fryzur",
+        "Religia",
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - fryzjerstwo wellness",
+        "rozwój kompetencji zawodowych - kompetencje zawodowe"
+      ],
+      "classes": [
+        "1FA",
+        "1S",
+        "1TFH",
+        "1WB",
+        "2CA",
+        "2CB",
+        "2FA",
+        "2FB",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3FC",
+        "3TFA",
+        "3TFB",
+        "4TFB"
+      ]
+    },
+    {
+      "code": "4",
+      "teachers": [
+        "AK",
+        "DP",
+        "Kj",
+        "KR"
+      ],
+      "subjects": [
+        "Bezpieczeństwo i Higiena Pracy",
+        "Chemia",
+        "Edukacja obywatelska",
+        "Geografia",
+        "Język angielski",
+        "Projektowanie fryzur",
+        "Techniki fryzjerskie",
+        "Wykonywanie fryzur na podstawie projektów (zajęcia praktyczne)",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - życie jako rozwój osobisty"
+      ],
+      "classes": [
+        "1B",
+        "1FC",
+        "1TFA",
+        "1TFH",
+        "2CA",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2K",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3B",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA"
+      ]
+    },
+    {
+      "code": "05",
+      "teachers": [
+        "Gt",
+        "MG"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "2CB",
+        "2K",
+        "3TFA",
+        "3TFB",
+        "4TFA",
+        "4TH"
+      ]
+    },
+    {
+      "code": "5",
+      "teachers": [
+        "BK",
+        "DP",
+        "PS",
+        "So"
+      ],
+      "subjects": [
+        "Projektowanie fryzur",
+        "Religia",
+        "Techniki fryzjerskie",
+        "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - barber"
+      ],
+      "classes": [
+        "1CB",
+        "1FB",
+        "1TFH",
+        "2FA",
+        "2TFB",
+        "3FB",
+        "3TFA",
+        "3TFB",
+        "4TFA",
+        "4TFB",
+        "5TFB"
+      ]
+    },
+    {
+      "code": "6",
+      "teachers": [
+        "BK",
+        "DP",
+        "EM",
+        "JA"
+      ],
+      "subjects": [
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "2TFA",
+        "2TFB"
+      ]
+    },
+    {
+      "code": "09",
+      "teachers": [
+        "IL"
+      ],
+      "subjects": [
+        "rozwój kompetencji zawodowych - fryzjerstwo naturalne"
+      ],
+      "classes": [
+        "1FA",
+        "1FC",
+        "2FA",
+        "2FC",
+        "3TFA"
+      ]
+    },
+    {
+      "code": "17",
+      "teachers": [
+        "EO",
+        "FL",
+        "KY",
+        "LN",
+        "MC",
+        "MF",
+        "WB"
+      ],
+      "subjects": [
+        "Fizyka",
+        "Język niemiecki",
+        "Matematyka",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - matematyka w działalności gospodarczej"
+      ],
+      "classes": [
+        "1B",
+        "1CB",
+        "1FC",
+        "1K",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2FA",
+        "2FB",
+        "2S",
+        "2TFB",
+        "2WA",
+        "3B",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "18",
+      "teachers": [
+        "Bp",
+        "PS",
+        "So",
+        "WK"
+      ],
+      "subjects": [
+        "Historia",
+        "Język polski",
+        "Religia",
+        "Rozwój zainteresowań i kreatywności - obsługa klienta",
+        "Techniki fryzjerskie",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2CB",
+        "2FA",
+        "2K",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3CA",
+        "3CB",
+        "3FB",
+        "3TFA",
+        "3WA",
+        "4TFA"
+      ]
+    },
+    {
+      "code": "19",
+      "teachers": [
+        "Kj",
+        "MZ",
+        "WK"
+      ],
+      "subjects": [
+        "Edukacja obywatelska",
+        "Historia",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FA",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFH",
+        "1WA",
+        "1WB",
+        "2CA",
+        "2FA",
+        "2FB",
+        "2FC",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "4TFB",
+        "4TH",
+        "5TFB",
+        "5TH"
+      ]
+    },
+    {
+      "code": "22",
+      "teachers": [
+        "DK",
+        "KK",
+        "UM",
+        "WB",
+        "WK"
+      ],
+      "subjects": [
+        "Fizyka",
+        "Język polski",
+        "Rozwój zainteresowań i kreatywności - obsługa klienta",
+        "Zajęcia z wychowawcą",
+        "technika w produkcji gastronomicznej"
+      ],
+      "classes": [
+        "1FC",
+        "1K",
+        "1TFA",
+        "1TFH",
+        "1WA",
+        "1WB",
+        "2FA",
+        "2FB",
+        "2K",
+        "2S",
+        "2TFA",
+        "2WA",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "23",
+      "teachers": [
+        "AJ",
+        "MF",
+        "SE",
+        "WB"
+      ],
+      "subjects": [
+        "Biznes i Zarządzanie",
+        "Fizyka",
+        "Język niemiecki",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "3TFA",
+        "3TFB",
+        "3WA"
+      ]
+    },
+    {
+      "code": "26",
+      "teachers": [
+        "AH",
+        "EO",
+        "MU",
+        "Sp"
+      ],
+      "subjects": [
+        "Biologia",
+        "Chemia",
+        "Edukacja zdrowotna",
+        "Matematyka"
+      ],
+      "classes": [
+        "1FA",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "2CA",
+        "2CB",
+        "2FA",
+        "2K",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "4TFA",
+        "4TFB",
+        "4TH"
+      ]
+    },
+    {
+      "code": "27",
+      "teachers": [
+        "AK",
+        "MB",
+        "ML",
+        "Sp",
+        "ŁW"
+      ],
+      "subjects": [
+        "Biologia",
+        "Edukacja zdrowotna",
+        "Język angielski",
+        "Język angielski zawodowy",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TH",
+        "2CB",
+        "2FB",
+        "2FC",
+        "2K",
+        "2S",
+        "2TFA",
+        "3CB",
+        "3FC",
+        "3K",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB"
+      ]
+    },
+    {
+      "code": "28",
+      "teachers": [
+        "ML",
+        "MU"
+      ],
+      "subjects": [
+        "Biologia",
+        "Chemia",
+        "Edukacja zdrowotna",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1TFB",
+        "1TFH",
+        "2CA",
+        "2FB",
+        "2FC",
+        "2S",
+        "2TFA",
+        "2WA",
+        "3CA",
+        "3FB",
+        "3TFA",
+        "3TFB",
+        "4TFA",
+        "4TH"
+      ]
+    },
+    {
+      "code": "29",
+      "teachers": [
+        "BI",
+        "EO",
+        "KK",
+        "RJ",
+        "ŁW"
+      ],
+      "subjects": [
+        "Język angielski zawodowy",
+        "Matematyka",
+        "Zajęcia z wychowawcą",
+        "technologia gastronomiczna z towaroznawstwem"
+      ],
+      "classes": [
+        "1CA",
+        "1FB",
+        "1K",
+        "1S",
+        "1TFB",
+        "1WA",
+        "1WB",
+        "2CB",
+        "2FB",
+        "2K",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3K",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "30",
+      "teachers": [
+        "AH",
+        "FA",
+        "Kj",
+        "KW",
+        "Mr",
+        "ŁW"
+      ],
+      "subjects": [
+        "Edukacja obywatelska",
+        "Język angielski zawodowy",
+        "Język polski",
+        "Zajęcia z wychowawcą",
+        "technika w produkcji gastronomicznej"
+      ],
+      "classes": [
+        "1TH",
+        "1WA",
+        "1WB",
+        "2CA",
+        "2CB",
+        "2FA",
+        "2FC",
+        "2WA",
+        "3CA",
+        "3CB",
+        "3FA",
+        "3FC",
+        "3K",
+        "3TFB"
+      ]
+    },
+    {
+      "code": "31",
+      "teachers": [
+        "AS",
+        "MU",
+        "Sp"
+      ],
+      "subjects": [
+        "Biologia",
+        "Chemia",
+        "Edukacja zdrowotna",
+        "Geografia",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1FB",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2K",
+        "2S",
+        "2TFA",
+        "2TFB",
+        "2TH",
+        "2WA",
+        "3CB",
+        "3FA",
+        "3FB",
+        "3FC",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFB",
+        "4TH",
+        "5TFB",
+        "5TH"
+      ]
+    },
+    {
+      "code": "32",
+      "teachers": [
+        "AK",
+        "Dn",
+        "MB",
+        "MG",
+        "MK",
+        "ŁW"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Technologie produkcji cukierniczej",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1B",
+        "1CA",
+        "1CB",
+        "1FB",
+        "1FC",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "2CA",
+        "2CB",
+        "2FA",
+        "2FB",
+        "2K",
+        "2TFA",
+        "2TH",
+        "3B",
+        "3CA",
+        "3FA",
+        "3K",
+        "3TFB",
+        "4TFB",
+        "4TH",
+        "5TFB"
+      ]
+    },
+    {
+      "code": "33",
+      "teachers": [
+        "EK",
+        "Gt",
+        "KE",
+        "MF",
+        "ŁW"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Język angielski zawodowy",
+        "Język niemiecki",
+        "Język polski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1B",
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1S",
+        "1TFA",
+        "1WB",
+        "2TFB",
+        "3B",
+        "3WA",
+        "4TFB",
+        "5TFB"
+      ]
+    },
+    {
+      "code": "34",
+      "teachers": [
+        "KK",
+        "MK",
+        "Mr",
+        "MU",
+        "Nm"
+      ],
+      "subjects": [
+        "Biologia",
+        "Matematyka",
+        "Technika w produkcji cukierniczej",
+        "rozwój kompetencji zawodowych - dekoracje w cukiernictwie",
+        "technologia gastronomiczna z towaroznawstwem"
+      ],
+      "classes": [
+        "1CB",
+        "1FA",
+        "1FC",
+        "1K",
+        "1TFA",
+        "1TFH",
+        "1TH",
+        "2CA",
+        "2FC",
+        "2S",
+        "2TFA",
+        "3CA",
+        "3CB",
+        "3K",
+        "3TFA",
+        "5TFB"
+      ]
+    },
+    {
+      "code": "37",
+      "teachers": [
+        "BC",
+        "MN",
+        "PM",
+        "Sa"
+      ],
+      "subjects": [
+        "Informatyka",
+        "Symulacyjna firma handlowa"
+      ],
+      "classes": [
+        "1CB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "2TFA",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "38",
+      "teachers": [
+        "MN",
+        "MY",
+        "PM"
+      ],
+      "subjects": [
+        "Informatyka",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "1WB",
+        "2TFB",
+        "2TH",
+        "3B",
+        "3TFA",
+        "3TFB"
+      ]
+    },
+    {
+      "code": "40",
+      "teachers": [
+        "DS",
+        "KK",
+        "KP",
+        "Mr",
+        "PM",
+        "Re",
+        "Sa",
+        "ŁW"
+      ],
+      "subjects": [
+        "Edukacja dla bezpieczeństwa",
+        "Język angielski zawodowy",
+        "Marketing w działalności handlowej",
+        "Obsługa klientów",
+        "Przedsiębiorca w handlu",
+        "Technika w produkcji cukierniczej",
+        "Technologie produkcji cukierniczej",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - kompetencje zawodowe",
+        "rozwój kompetencji zawodowych - zasady zdrowego żywienia"
+      ],
+      "classes": [
+        "1CA",
+        "1CB",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1K",
+        "1S",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "2CB",
+        "2K",
+        "2TH",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "41",
+      "teachers": [
+        "AO",
+        "BC",
+        "DS",
+        "Sa"
+      ],
+      "subjects": [
+        "Marketing w działalności handlowej",
+        "Obsługa klienta",
+        "Obsługa klientów",
+        "Organizacja sprzedaży",
+        "Pracownia sprzedaży",
+        "Przedsiębiorca w handlu",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1S",
+        "1TFH",
+        "1TH",
+        "2TH",
+        "3K",
+        "3TFB",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "42",
+      "teachers": [
+        "AO",
+        "DS",
+        "MU",
+        "ŁW"
+      ],
+      "subjects": [
+        "Biologia",
+        "Język angielski zawodowy",
+        "Obsługa klientów",
+        "Organizacja i technika sprzedaży",
+        "Organizacja sprzedaży",
+        "Pracownia sprzedaży",
+        "Towar jako przedmiot handlu",
+        "Towaroznawstwo"
+      ],
+      "classes": [
+        "1B",
+        "1FB",
+        "1S",
+        "1TFH",
+        "1TH",
+        "2S",
+        "2TH",
+        "3FA",
+        "3FB",
+        "3K",
+        "3TFB"
+      ]
+    },
+    {
+      "code": "43",
+      "teachers": [
+        "Dn",
+        "MB",
+        "MG",
+        "ŁW"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1B",
+        "1CA",
+        "1CB",
+        "1FA",
+        "1K",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "2TFB",
+        "3CA",
+        "3CB",
+        "3FB",
+        "3K",
+        "3TFB",
+        "4TFB",
+        "4TH",
+        "5TH"
+      ]
+    },
+    {
+      "code": "44",
+      "teachers": [
+        "AM",
+        "Dn",
+        "MG"
+      ],
+      "subjects": [
+        "Język angielski",
+        "Język niemiecki",
+        "Zajęcia z wychowawcą"
+      ],
+      "classes": [
+        "1B",
+        "1TFA",
+        "1TFB",
+        "1TFH",
+        "1TH",
+        "1WA",
+        "2K",
+        "2TFA",
+        "2TH",
+        "2WA",
+        "3TFA",
+        "3TFB",
+        "3WA",
+        "4TFA",
+        "4TFB",
+        "4TH",
+        "5TFB"
+      ]
+    },
+    {
+      "code": "prF2",
+      "teachers": [
+        "EM",
+        "IL",
+        "So"
+      ],
+      "subjects": [
+        "Zajęcia praktyczne - wykonywanie usług fryzjerskich"
+      ],
+      "classes": [
+        "1TFA",
+        "1TFB",
+        "2TFA",
+        "2TFB",
+        "3TFA",
+        "3TFB"
+      ]
+    },
+    {
+      "code": "prF3",
+      "teachers": [
+        "IL",
+        "So"
+      ],
+      "subjects": [
+        "Techniki fryzjerskie"
+      ],
+      "classes": [
+        "1CB",
+        "1FB",
+        "1TFB",
+        "2FA",
+        "2FC",
+        "2TFA",
+        "3FA"
+      ]
+    },
+    {
+      "code": "prS",
+      "teachers": [
+        "KS",
+        "MK",
+        "Re"
+      ],
+      "subjects": [
+        "Technika w produkcji cukierniczej",
+        "Technologie produkcji cukierniczej",
+        "Zajęcia z wychowawcą",
+        "rozwój kompetencji zawodowych - dekoracje w cukiernictwie",
+        "technika w produkcji gastronomicznej"
+      ],
+      "classes": [
+        "1CA",
+        "2CA",
+        "2CB",
+        "2K",
+        "3CA",
+        "3CB"
+      ]
+    }
+  ],
+  "excluded_pe_rooms": [
+    "8/39/siłownia"
+  ],
+  "mixed_use_pe_rooms": [],
+  "classes_count": 40,
+  "validity_text": "Plan lekcji obowiązuje od 07.09.2026 do 11.12.2026",
+  "source_url": "https://plan.szkolamistrzow.info/plan-lekcji-2026-09-07.html",
+  "source_sha256": "746a90cd823e3dd399e454516f53ae6947299cad48a3808aafff620ca087a8bb",
+  "retrieved_at": "2026-12-02T12:01:15+00:00"
+}

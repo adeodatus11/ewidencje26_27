@@ -1,0 +1,59 @@
+﻿code;full_name;name_status;homeroom_classes;subjects;classes;rooms;room_usage
+AH;Agnieszka Hudziec;potwierdzone_w_planie;2CA;Chemia | Zajęcia z wychowawcą;1FA | 1FC | 1K | 1S | 1TFA | 1TFB | 1TFH | 1TH | 2CA | 2CB | 2K | 2TFA | 2TFB | 2TH | 3CA | 3CB | 3FA | 3FB | 3FC | 3K | 3TFA | 3TFB | 4TFA | 4TFB | 4TH;26 | 30;{'26': 25, '30': 1}
+AJ;Joanna Antoszewska;potwierdzone_w_planie;3WA;Wychowanie fizyczne | Zajęcia z wychowawcą;1FA | 1FB | 2CB | 2K | 3CA | 3TFB | 3WA | 5TFB;23;{'23': 1}
+AK;Aleksandra Karczmarz;potwierdzone_w_planie;2TFA;Język angielski | Zajęcia z wychowawcą;1TFH | 2CA | 2FA | 2FB | 2FC | 2K | 2S | 2TFA | 2TH | 3FC | 5TFB;4 | 27 | 32;{'4': 6, '27': 6, '32': 9}
+AM;Anna Misiąg;potwierdzone_w_planie;5TFB;Język niemiecki | Zajęcia z wychowawcą;1TFA | 1TFB | 1TFH | 1TH | 1WA | 2TFA | 2TH | 2WA | 3TFA | 3TFB | 3WA | 4TFA | 4TFB | 4TH | 5TFB;44;{'44': 26}
+AO;Anna Kosin;potwierdzone_w_planie;4TH;Marketing w działalności handlowej | Organizacja i technika sprzedaży | Organizacja sprzedaży | Pracownia sprzedaży | Towar jako przedmiot handlu | Towaroznawstwo | Zajęcia z wychowawcą;1S | 1TFH | 1TH | 2S | 2TH | 3K | 3TFB | 4TH;41 | 42;{'41': 6, '42': 23}
+AS;Alicja Smereka;potwierdzone_w_planie;1TFH;Geografia | Zajęcia z wychowawcą;1TFA | 1TFB | 1TFH | 1TH | 1WA | 1WB | 2TFA | 2TFB | 2TH | 2WA | 3TFA | 3TFB | 3WA | 4TFB | 4TH | 5TH;31;{'31': 26}
+BC;Bożena Czukiewska;potwierdzone_w_planie;2TH;Pracownia sprzedaży | Symulacyjna firma handlowa | Zajęcia z wychowawcą;1TFH | 2TH | 4TH;37 | 41;{'37': 5, '41': 12}
+BI;Iwona Bujanowska;potwierdzone_w_planie;1S;Matematyka | Zajęcia z wychowawcą;1S | 1TFB | 2K | 2TFB | 2TH | 2WA | 3FA | 3FB | 3TFB | 3WA | 4TH | 5TH;29;{'29': 26}
+BK;Beata Krzemińska;potwierdzone_w_planie;3FB;Projektowanie fryzur | Techniki fryzjerskie | Zajęcia praktyczne - projektowanie i wykonywanie fryzur | Zajęcia praktyczne - wykonywanie usług fryzjerskich | Zajęcia z wychowawcą | rozwój kompetencji zawodowych - barber;1FB | 1TFH | 3FB | 4TFA | 5TFB;5 | 6;{'5': 29, '6': 7}
+Bp;;brak_pełnego_nazwiska_w_planie;;Język polski;1K | 1TFB | 2FA | 2TH | 3FB | 3TFA | 4TFA;18;{'18': 18}
+DK;Krystyna Dalach;potwierdzone_w_planie;2FA;Wychowanie fizyczne | Zajęcia z wychowawcą;1FC | 1TFA | 2FA | 2TFB | 3FA | 4TFA | 4TFB | 5TH;22;{'22': 1}
+Dn;;brak_pełnego_nazwiska_w_planie;;Język angielski;1B | 1FA | 4TH | 5TH;32 | 43 | 44;{'32': 1, '43': 5, '44': 3}
+DP;Paweł Danielewski;potwierdzone_w_planie;4TFA;Geografia | Projektowanie fryzur | Techniki fryzjerskie | Zajęcia praktyczne - wykonywanie usług fryzjerskich | Zajęcia z wychowawcą;1TFA | 1TFH | 2TFB | 3TFA | 3TFB | 4TFA;3 | 4 | 5 | 6;{'3': 6, '4': 8, '5': 4, '6': 14}
+DS;;brak_pełnego_nazwiska_w_planie;;Marketing w działalności handlowej | Obsługa klientów | rozwój kompetencji zawodowych - kompetencje zawodowe;1S | 1TFH | 1TH | 2S | 3TFB | 4TH | 5TH;3 | 40 | 41 | 42;{'3': 3, '40': 7, '41': 5, '42': 2}
+EK;Ewelina Krycia;potwierdzone_w_planie;1TFA;Język polski | Zajęcia z wychowawcą;1CA | 1CB | 1FA | 1FB | 1S | 1TFA | 2TFB | 3WA | 4TFB | 5TFB;33;{'33': 24}
+EM;;brak_pełnego_nazwiska_w_planie;;Zajęcia praktyczne - wykonywanie usług fryzjerskich;1TFA | 1TFB | 2TFB | 3TFB;6 | prF2;{'6': 7, 'prF2': 20}
+EO;;brak_pełnego_nazwiska_w_planie;;Matematyka;1CA | 1CB | 1FB | 1K | 1WA | 1WB | 2CB | 2FA | 2FB | 3FC;17 | 26 | 29;{'17': 7, '26': 1, '29': 11}
+FA;Anna Filipek;potwierdzone_w_planie;1WB;Język polski | Zajęcia z wychowawcą;1TH | 1WA | 1WB | 2CA | 2CB | 2FC | 3CA | 3CB | 3FA | 3FC | 3K;30;{'30': 24}
+FL;;brak_pełnego_nazwiska_w_planie;;Matematyka | rozwój kompetencji zawodowych - matematyka w działalności gospodarczej;4TFA | 4TFB;17;{'17': 8}
+Gt;Anna Galert;potwierdzone_w_planie;1FB;Język angielski | Zajęcia z wychowawcą;1CA | 1CB | 1FA | 1FB | 1FC | 1K | 1S | 1TFA | 1TFB | 3TFB | 4TFA;05 | 33;{'05': 22, '33': 2}
+IL;Iwona Leńczowska;potwierdzone_w_planie;2FC;Techniki fryzjerskie | Zajęcia praktyczne - wykonywanie usług fryzjerskich | Zajęcia z wychowawcą | rozwój kompetencji zawodowych - fryzjerstwo naturalne;1FA | 1FC | 2FA | 2FC | 2TFA | 3FA | 3TFA;2 | 09 | prF2 | prF3;{'2': 4, '09': 7, 'prF2': 13, 'prF3': 3}
+JA;Agnieszka Jastrzębska- Majtyka;potwierdzone_w_planie;4TFB;Projektowanie fryzur | Techniki fryzjerskie | Zajęcia praktyczne - projektowanie i wykonywanie fryzur | Zajęcia praktyczne - wykonywanie usług fryzjerskich | Zajęcia z wychowawcą | rozwój kompetencji zawodowych - fryzjerstwo wellness;1FA | 2FB | 2TFA | 4TFB;3 | 6;{'3': 22, '6': 7}
+KE;;brak_pełnego_nazwiska_w_planie;;Język polski;1B | 3B;33;{'33': 7}
+Kj;;brak_pełnego_nazwiska_w_planie;;Edukacja obywatelska;2CA | 2CB | 2FA | 2FB | 2FC | 2K | 2S | 2TFA | 2TFB | 2TH | 2WA | 3CA | 3CB | 3FA | 3FB | 3FC | 3K | 3TFA | 3TFB | 3WA;4 | 19 | 30;{'4': 16, '19': 1, '30': 3}
+KK;Katarzyna Świerzewicz;potwierdzone_w_planie;1K;Zajęcia z wychowawcą | rozwój kompetencji zawodowych - zasady zdrowego żywienia | technika w produkcji gastronomicznej | technologia gastronomiczna z towaroznawstwem;1K | 2K;22 | 29 | 34 | 40;{'22': 1, '29': 6, '34': 4, '40': 1}
+KP;;brak_pełnego_nazwiska_w_planie;;Edukacja dla bezpieczeństwa | Wychowanie fizyczne;1CA | 1CB | 1FA | 1FB | 1FC | 1K | 1S | 1TFA | 1TFH | 1WA | 1WB | 2CA | 2FB | 2S;3 | 40;{'3': 2, '40': 7}
+KR;Marcin Kruk;potwierdzone_w_planie;2FB;Bezpieczeństwo i Higiena Pracy | Chemia | Projektowanie fryzur | Techniki fryzjerskie | Wykonywanie fryzur na podstawie projektów (zajęcia praktyczne) | Zajęcia z wychowawcą | rozwój kompetencji zawodowych - życie jako rozwój osobisty;1B | 1FC | 2FB | 3B;4;{'4': 27}
+KS;Krystyna Stępień;potwierdzone_w_planie;1CA;Technika w produkcji cukierniczej | Technologie produkcji cukierniczej | Zajęcia z wychowawcą | rozwój kompetencji zawodowych - dekoracje w cukiernictwie;1CA | 2CA | 3CA;prS;{'prS': 18}
+KW;Kamil Wójcik;potwierdzone_w_planie;2WA;Wychowanie fizyczne | Zajęcia z wychowawcą;1TH | 1WB | 2K | 2TFB | 2TH | 2WA | 3K | 3TFB | 4TFB | 4TH;30;{'30': 1}
+KY;;brak_pełnego_nazwiska_w_planie;;Matematyka;1B | 3B;17;{'17': 6}
+LN;Lidia Nestoruk;potwierdzone_w_planie;1FC;Wychowanie fizyczne | Zajęcia z wychowawcą;1FC | 1K | 1TFA | 1TFB | 1TFH | 3TFA | 3WA | 5TFB | 5TH;17;{'17': 1}
+MB;Małgorzata Biezmienow;potwierdzone_w_planie;3CA;Język angielski | Zajęcia z wychowawcą;1CB | 1FB | 1K | 1TFA | 1TFH | 1TH | 2TFB | 3CA | 3CB | 3FA | 3FB | 3K | 4TFB;27 | 32 | 43;{'27': 3, '32': 10, '43': 10}
+MC;Marcin Cieśla;potwierdzone_w_planie;2S;Wychowanie fizyczne | Zajęcia z wychowawcą;1S | 1TFB | 1TFH | 1WA | 1WB | 2S | 2WA | 3CA;17;{'17': 1}
+MF;Małgorzata Fiodorów;potwierdzone_w_planie;2TFB;Język niemiecki | Zajęcia z wychowawcą;1TFA | 1TFB | 1TFH | 1TH | 1WA | 1WB | 2TFB | 2WA | 3TFB | 3WA | 4TH | 5TH;17 | 23 | 33;{'17': 20, '23': 2, '33': 2}
+MG;Mariola Granatowska;potwierdzone_w_planie;2CB;Język angielski | Zajęcia z wychowawcą;1B | 1TFB | 1TH | 2CB | 2K | 3B | 3TFA | 3TFB | 4TH;05 | 32 | 43 | 44;{'05': 5, '32': 9, '43': 5, '44': 2}
+MK;;brak_pełnego_nazwiska_w_planie;;Technika w produkcji cukierniczej | Technologie produkcji cukierniczej | rozwój kompetencji zawodowych - dekoracje w cukiernictwie;1CB | 3CB;32 | 34 | prS;{'32': 4, '34': 2, 'prS': 1}
+ML;Barbara Małecka;potwierdzone_w_planie;3K;Biologia | Edukacja zdrowotna | Zajęcia z wychowawcą;2CA | 2FB | 2TFA | 3FB | 3K | 3TFA | 3TFB | 3WA | 4TFA;27 | 28;{'27': 9, '28': 17}
+MN;;brak_pełnego_nazwiska_w_planie;;Informatyka;1TFA | 1TFB | 1TFH | 2TFA | 3TFB;37 | 38;{'37': 4, '38': 4}
+MP;Małgorzata Pietrycha;potwierdzone_w_planie;3FC;Wychowanie fizyczne | Zajęcia z wychowawcą;1CB | 1TH | 2FB | 2FC | 2TH | 3FB | 3FC | 4TH;3;{'3': 1}
+Mr;;brak_pełnego_nazwiska_w_planie;;rozwój kompetencji zawodowych - zasady zdrowego żywienia | technika w produkcji gastronomicznej | technologia gastronomiczna z towaroznawstwem;2K | 3K;30 | 34 | 40;{'30': 1, '34': 2, '40': 2}
+MU;Anna Mucha;potwierdzone_w_planie;1CB;Biologia | Chemia | Edukacja zdrowotna | Zajęcia z wychowawcą;1CA | 1CB | 1FA | 1FB | 1TFB | 1TFH | 2FA | 2FC | 2S | 2TH | 2WA | 3CA | 3FA | 3FB | 4TH;26 | 28 | 31 | 34 | 42;{'26': 4, '28': 16, '31': 3, '34': 1, '42': 3}
+MY;Magdalena Taszycka;potwierdzone_w_planie;3TFA;Informatyka | Zajęcia z wychowawcą;1CA | 1CB | 1FA | 1FB | 1FC | 1K | 1S | 1TFA | 1TFB | 1TFH | 1TH | 1WA | 1WB | 2TFB | 2TH | 3TFA | 3TFB;38;{'38': 26}
+MZ;Magdalena Zaleska;potwierdzone_w_planie;3FA;Historia | Zajęcia z wychowawcą;1CB | 1FA | 1TFA | 1TFH | 2CA | 2FA | 2FB | 2FC | 2TFB | 2TH | 3FA | 3FB | 3FC | 3K | 3TFA | 3TFB | 4TFB | 4TH | 5TFB | 5TH;19;{'19': 23}
+Nm;;brak_pełnego_nazwiska_w_planie;;Matematyka;1FA | 1FC | 1TFA | 1TFH | 1TH | 2CA | 2FC | 2S | 2TFA | 3CA | 3CB | 3K | 3TFA | 5TFB;34;{'34': 27}
+PM;Paweł Młynarczyk;potwierdzone_w_planie;1WA;Edukacja dla bezpieczeństwa | Informatyka | Zajęcia z wychowawcą;1CA | 1CB | 1FB | 1FC | 1K | 1S | 1TFB | 1TH | 1WA | 1WB | 3B;37 | 38 | 40;{'37': 4, '38': 4, '40': 5}
+PS;;brak_pełnego_nazwiska_w_planie;;Religia;1CA | 1CB | 1FA | 1FB | 1FC | 1K | 1S | 1TFA | 1TFB | 1TFH | 1TH | 1WA | 2CA | 2CB | 2FA | 2S | 2TFA | 2TFB | 2TH | 2WA | 3FB | 3TFB | 4TFA | 4TFB | 5TFB;3 | 5 | 18;{'3': 1, '5': 1, '18': 1}
+Re;;brak_pełnego_nazwiska_w_planie;;Technika w produkcji cukierniczej | Technologie produkcji cukierniczej | rozwój kompetencji zawodowych - dekoracje w cukiernictwie | technika w produkcji gastronomicznej;1CB | 2CB | 2K;40 | prS;{'40': 6, 'prS': 5}
+RJ;Julita Rejno;potwierdzone_w_planie;3CB;Wychowanie fizyczne | Zajęcia z wychowawcą;1CA | 1FA | 1S | 2CA | 2TFA | 2WA | 3CB | 3K | 3WA;29;{'29': 1}
+Sa;Agnieszka Skarupa;potwierdzone_w_planie;5TH;Obsługa klienta | Obsługa klientów | Organizacja sprzedaży | Pracownia sprzedaży | Przedsiębiorca w handlu | Symulacyjna firma handlowa | Zajęcia z wychowawcą;1TFH | 1TH | 2TH | 3K | 3TFB | 4TH | 5TH;37 | 40 | 41;{'37': 16, '40': 5, '41': 16}
+SD;;brak_pełnego_nazwiska_w_planie;;Wychowanie fizyczne;1CA | 1CB | 3FB;;{}
+SE;Eleonora Smirnow-Zechman;potwierdzone_w_planie;;Biznes i Zarządzanie;1CA | 1CB | 1FA | 1FB | 1FC | 1K | 1S | 1TFA | 1TFB | 1TFH | 1TH | 1WA | 1WB | 2TFA | 2TFB | 2TH;23;{'23': 25}
+SM;Sylwia Mikołajczak;potwierdzone_w_planie;1FA;Podstawy fryzjerstwa | Techniki fryzjerskie | Zajęcia z wychowawcą;1CB | 1FA | 1FB | 1FC | 1TFA | 1TFB | 1TFH | 2FA | 2FB | 2FC | 2TFA | 2TFB | 3FA | 3FB | 3FC | 3TFA | 3TFB;2;{'2': 25}
+So;Anna Sobczak;potwierdzone_w_planie;1TFB;Techniki fryzjerskie | Zajęcia praktyczne - wykonywanie usług fryzjerskich | Zajęcia z wychowawcą;1CB | 1FB | 1TFB | 2FA | 2TFA | 2TFB;2 | 5 | 18 | prF2 | prF3;{'2': 3, '5': 6, '18': 3, 'prF2': 7, 'prF3': 10}
+Sp;Karolina Sałdyka-Rusek;potwierdzone_w_planie;2K;Biologia | Edukacja zdrowotna | Zajęcia z wychowawcą;1FC | 1K | 1S | 1TFA | 1TH | 2CB | 2K | 2S | 2TFB | 3CB | 3FA | 3FC | 4TFB | 5TFB;26 | 27 | 31;{'26': 4, '27': 7, '31': 15}
+UM;Magdalena Ulanowska;potwierdzone_w_planie;3TFB;Język polski | Zajęcia z wychowawcą;1FC | 1TFH | 2FB | 2K | 2S | 2TFA | 2WA | 3TFB | 4TH | 5TH;22;{'22': 25}
+WB;;brak_pełnego_nazwiska_w_planie;;Fizyka;1TFA | 1TFB | 1TFH | 1TH | 1WA | 1WB | 2TFA | 2TFB | 2TH | 2WA | 3TFA | 3TFB | 3WA | 4TFA | 4TFB | 4TH;2 | 17 | 22 | 23;{'2': 4, '17': 1, '22': 6, '23': 5}
+WK;Waldemar Kaczorowski;potwierdzone_w_planie;1TH;Historia | Rozwój zainteresowań i kreatywności - obsługa klienta | Zajęcia z wychowawcą;1CA | 1FB | 1FC | 1K | 1S | 1TFB | 1TH | 1WA | 1WB | 2CB | 2K | 2S | 2TFA | 2WA | 3CA | 3CB | 3WA | 4TFA;18 | 19 | 22;{'18': 15, '19': 7, '22': 1}
+ŁW;;brak_pełnego_nazwiska_w_planie;;Język angielski | Język angielski zawodowy;1B | 1CA | 1FC | 1S | 2S | 3CA | 3CB | 3FA | 3FB | 3FC | 3K | 3TFB | 4TFA | 4TFB | 4TH;2 | 27 | 29 | 30 | 32 | 33 | 40 | 42 | 43;{'2': 1, '27': 5, '29': 4, '30': 4, '32': 3, '33': 1, '40': 1, '42': 3, '43': 2}
